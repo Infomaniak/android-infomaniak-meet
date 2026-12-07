@@ -29,6 +29,5 @@ dependencyResolutionManagement {
 rootProject.name = "kMeet"
 
 include(
-    ":app",
-    ":Core:Legacy",
+    ":app"
 )
