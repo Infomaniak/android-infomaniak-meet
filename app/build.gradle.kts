@@ -59,8 +59,6 @@ kotlin {
 }
 
 dependencies {
-    implementation(project(":Core:Legacy"))
-
     implementation(core.infomaniak.core.common)
     implementation(core.infomaniak.core.inappupdate)
     implementation(core.infomaniak.core.network)
@@ -70,6 +68,7 @@ dependencies {
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar"))))
     implementation(libs.kotlin.stdlib.jdk8)
     implementation(core.kotlinx.coroutines.android)
+    implementation(core.kotlinx.serialization.json)
 
     implementation(core.appcompat)
     implementation(core.constraintlayout)
