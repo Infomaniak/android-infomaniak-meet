@@ -1,6 +1,6 @@
 [versions]
 gradle = "9.4.1"
-jitsiMeetSdk = "13.3.3"
+jitsiMeetSdk = "13.4.1"
 kotlin = "2.4.21"
 preferenceKtx = "1.2.1"
 
